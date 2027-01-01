@@ -1,0 +1,11 @@
+.git
+.venv
+.vscode
+.playwright-cli
+.pytest_cache
+tmp
+dist
+*.stl
+screenshot*.png
+__pycache__
+.DS_Store

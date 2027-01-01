@@ -222,6 +222,11 @@ async def _read_upload_artwork(upload: UploadFile) -> tuple[bytes, str, str]:
     return payload, upload_name, media_type
 
 
+@app.get("/healthz")
+async def healthz() -> dict[str, str]:
+    return {"status": "ok"}
+
+
 @app.get("/", response_class=HTMLResponse)
 def index(request: Request) -> HTMLResponse:
     return _render_page(request)
